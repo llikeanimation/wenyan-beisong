@@ -5,8 +5,8 @@ window.CATALOG = [
   { no: 2, slug: 'qihuangong', title: '齐桓公伐楚', author: '〔先秦〕《左传·僖公四年》', paras: 5, words: 27, marks: 28, chars: 448, ready: true },
   { no: 3, slug: 'zhuzhiwu', title: '烛之武退秦师', author: '〔先秦〕《左传·僖公三十年》', paras: 3, words: 38, marks: 38, chars: 435, ready: true },
   { no: 4, slug: 'lvxiang', title: '吕相绝秦', author: '〔先秦〕《左传·成公十三年》', paras: 7, words: 84, marks: 87, chars: 1008, ready: true },
-  { no: 5, slug: 'goujian', title: '勾践灭吴', author: '〔先秦〕《国语·越语上》', paras: 9, words: 94, marks: 96, chars: 1658, ready: true },
-  { no: 6, slug: 'paodingjie', title: '庖丁解牛', author: '〔先秦〕《庄子·养生主》', paras: 4, words: 0, marks: 0, chars: 361, ready: true },
+  { no: 5, slug: 'goujian', title: '勾践灭吴', author: '〔先秦〕《国语·越语上》', paras: 9, words: 93, marks: 95, chars: 1658, ready: true },
+  { no: 6, slug: 'paodingjie', title: '庖丁解牛', author: '〔先秦〕《庄子·养生主》', paras: 4, words: 40, marks: 40, chars: 361, ready: true },
   { no: 7, slug: 'chulong', title: '触龙说赵太后', author: '〔先秦〕《战国策·赵策四》', paras: 6, words: 70, marks: 72, chars: 814, ready: true },
   { no: 8, slug: 'shizuo', title: '子路曾皙冉有公西华侍坐', author: '〔先秦〕《论语·先进》', paras: 22, words: 32, marks: 32, chars: 491, ready: true },
   { no: 9, slug: 'jishi', title: '季氏将伐颛臾', author: '〔先秦〕《论语·季氏》', paras: 6, words: 34, marks: 34, chars: 383, ready: true },
@@ -25,7 +25,7 @@ window.CATALOG = [
   { no: 22, slug: 'liuguolun', title: '六国论', author: '〔北宋〕苏洵 · 选自《嘉祐集·权书》', paras: 5, words: 52, marks: 53, chars: 674, ready: true },
   { no: 23, slug: 'liuhoulun', title: '留侯论', author: '〔北宋〕苏轼 · 选自《东坡七集·应诏集》', paras: 7, words: 61, marks: 63, chars: 772, ready: true },
   { no: 24, slug: 'chuanshilou', title: '传是楼记', author: '〔清〕汪琬 · 选自《尧峰文钞》', paras: 5, words: 73, marks: 74, chars: 901, ready: true },
-  { no: 25, slug: 'shishuo', title: '师说', author: '〔唐〕韩愈 · 选自《昌黎先生集》', paras: 4, words: 0, marks: 0, chars: 549, ready: true }
+  { no: 25, slug: 'shishuo', title: '师说', author: '〔唐〕韩愈 · 选自《昌黎先生集》', paras: 4, words: 42, marks: 43, chars: 549, ready: true }
 ];
 /* 目标是 25 篇：其余篇目加到上面数组里、把 ready 设为 false 即可占位，
    内容补齐后改成 true 并删掉 ready 字段也行（缺省按 true 处理）。 */
