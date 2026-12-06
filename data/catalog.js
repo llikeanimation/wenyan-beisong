@@ -6,18 +6,18 @@ window.CATALOG = [
   { no: 3, slug: 'zhuzhiwu', title: '烛之武退秦师', author: '〔先秦〕《左传·僖公三十年》', paras: 3, words: 38, marks: 38, chars: 435, ready: true },
   { no: 4, slug: 'lvxiang', title: '吕相绝秦', author: '〔先秦〕《左传·成公十三年》', paras: 7, words: 84, marks: 87, chars: 1008, ready: true },
   { no: 5, slug: 'goujian', title: '勾践灭吴', author: '〔先秦〕《国语·越语上》', paras: 9, words: 93, marks: 95, chars: 1658, ready: true },
-  { no: 6, slug: 'paodingjie', title: '庖丁解牛', author: '〔先秦〕《庄子·养生主》', paras: 4, words: 40, marks: 40, chars: 361, ready: true },
+  { no: 6, slug: 'paodingjie', title: '庖丁解牛', author: '〔先秦〕《庄子·养生主》', paras: 4, words: 39, marks: 39, chars: 361, ready: true },
   { no: 7, slug: 'chulong', title: '触龙说赵太后', author: '〔先秦〕《战国策·赵策四》', paras: 6, words: 70, marks: 72, chars: 814, ready: true },
   { no: 8, slug: 'shizuo', title: '子路曾皙冉有公西华侍坐', author: '〔先秦〕《论语·先进》', paras: 22, words: 32, marks: 32, chars: 491, ready: true },
   { no: 9, slug: 'jishi', title: '季氏将伐颛臾', author: '〔先秦〕《论语·季氏》', paras: 6, words: 34, marks: 34, chars: 383, ready: true },
   { no: 10, slug: 'xiaoyaoyou', title: '逍遥游', author: '〔先秦〕《庄子·逍遥游》', paras: 3, words: 58, marks: 58, chars: 913, ready: true },
-  { no: 11, slug: 'quyuan', title: '屈原列传', author: '〔汉〕司马迁 · 选自《史记·屈原贾生列传》', paras: 10, words: 54, marks: 54, chars: 1537, ready: true },
+  { no: 11, slug: 'quyuan', title: '屈原列传', author: '〔汉〕司马迁 · 选自《史记·屈原贾生列传》', paras: 10, words: 51, marks: 51, chars: 1537, ready: true },
   { no: 12, slug: 'qihuanjinwen', title: '齐桓晋文之事', author: '〔先秦〕《孟子·梁惠王上》', paras: 10, words: 75, marks: 75, chars: 1773, ready: true },
   { no: 13, slug: 'xuxing', title: '许行', author: '〔先秦〕《孟子·滕文公上》', paras: 8, words: 73, marks: 73, chars: 926, ready: true },
   { no: 14, slug: 'quanxue', title: '劝学', author: '〔先秦〕《荀子·劝学》', paras: 8, words: 75, marks: 75, chars: 1051, ready: true },
   { no: 15, slug: 'jianzhukeshu', title: '谏逐客书', author: '〔秦〕李斯 · 选自《史记·李斯列传》', paras: 7, words: 71, marks: 71, chars: 911, ready: true },
   { no: 16, slug: 'lunguisushu', title: '论贵粟疏', author: '〔汉〕晁错 · 选自《汉书·食货志》', paras: 7, words: 77, marks: 79, chars: 1262, ready: true },
-  { no: 17, slug: 'suwu', title: '苏武传', author: '〔汉〕班固 · 选自《汉书·李广苏建传》', paras: 8, words: 72, marks: 73, chars: 1158, ready: true },
+  { no: 17, slug: 'suwu', title: '苏武传', author: '〔汉〕班固 · 选自《汉书·李广苏建传》', paras: 8, words: 68, marks: 69, chars: 1158, ready: true },
   { no: 18, slug: 'baorenanshu', title: '报任安书', author: '〔汉〕司马迁 · 选自《汉书·司马迁传》', paras: 12, words: 365, marks: 368, chars: 3038, ready: true },
   { no: 19, slug: 'wushanwuxia', title: '巫山巫峡', author: '〔北魏〕郦道元 · 选自《水经注·江水》', paras: 2, words: 83, marks: 84, chars: 697, ready: true },
   { no: 20, slug: 'lanting', title: '兰亭集序', author: '〔东晋〕王羲之 · 选自《晋书·王羲之传》', paras: 3, words: 50, marks: 50, chars: 390, ready: true },
@@ -25,7 +25,7 @@ window.CATALOG = [
   { no: 22, slug: 'liuguolun', title: '六国论', author: '〔北宋〕苏洵 · 选自《嘉祐集·权书》', paras: 5, words: 52, marks: 53, chars: 674, ready: true },
   { no: 23, slug: 'liuhoulun', title: '留侯论', author: '〔北宋〕苏轼 · 选自《东坡七集·应诏集》', paras: 7, words: 61, marks: 63, chars: 772, ready: true },
   { no: 24, slug: 'chuanshilou', title: '传是楼记', author: '〔清〕汪琬 · 选自《尧峰文钞》', paras: 5, words: 73, marks: 74, chars: 901, ready: true },
-  { no: 25, slug: 'shishuo', title: '师说', author: '〔唐〕韩愈 · 选自《昌黎先生集》', paras: 4, words: 43, marks: 44, chars: 549, ready: true }
+  { no: 25, slug: 'shishuo', title: '师说', author: '〔唐〕韩愈 · 选自《昌黎先生集》', paras: 4, words: 40, marks: 41, chars: 549, ready: true }
 ];
 /* 目标是 25 篇：其余篇目加到上面数组里、把 ready 设为 false 即可占位，
    内容补齐后改成 true 并删掉 ready 字段也行（缺省按 true 处理）。 */
